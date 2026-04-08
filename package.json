@@ -1,0 +1,13 @@
+{
+  "name": "embr-cache-test",
+  "version": "1.0.0",
+  "description": "Minimal app to test Embr cache (Valkey) integration",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "express": "^4.21.0",
+    "ioredis": "^5.4.1"
+  }
+}

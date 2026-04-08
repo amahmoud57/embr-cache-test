@@ -1,0 +1,4 @@
+cache:
+  enabled: true
+  mode: managed
+  maxMemory: 128
